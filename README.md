@@ -1,7 +1,6 @@
 # Algorithm-quizzes
 
-C++ 面试算法刷题记录：**白天 20 分钟写思路卡（`notes/`），代码放到 `solutions/`**。
-配合 12 周 C++ 换岗计划使用，目标：2 月底投递前过完 Hot 100 前 60 题（外加手写五件套在 cpp-labs）。
+C++ 刷题记录：白天写思路卡（`notes/`），周末写可编译题解（`solutions/`），全部单文件可独立编译。
 
 ## 目录结构
 
@@ -45,4 +44,4 @@ g++ -std=c++17 -g -O1 -Wall -Wextra -fsanitize=address,undefined \
 ## 相关仓库
 
 - [cpp-labs](https://github.com/Gao123-help/cpp-labs)：手写 STL / 并发 / 网络 lab
-- [mini-futures](https://github.com/Gao123-help/mini-futures)：低延迟撮合引擎主项目
+- [mini-futures](https://github.com/Gao123-help/mini-futures)：C++ 低延迟撮合引擎
